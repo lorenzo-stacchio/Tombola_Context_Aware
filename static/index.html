@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tombola Context-Aware</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link id="theme-font" rel="stylesheet" href="data:text/css,">
+</head>
+<body>
+  <div id="bg"></div>
+  <header class="top">
+    <a href="#/" class="brand"><span id="ornaments"></span><span id="title">Tombola</span></a>
+    <div class="sub" id="subtitle"></div>
+    <div class="top-actions">
+      <button id="btn-voice" class="ghost" title="Voce on/off">🔊</button>
+      <button id="btn-themes" class="ghost">🎨 Temi</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <!-- Editor temi -->
+  <dialog id="theme-dialog">
+    <form method="dialog" class="dlg">
+      <h2>🎨 Temi delle case</h2>
+      <p class="muted">Incolla o carica un file JSON di configurazione (anche generato da un LLM).
+        Se l'<code>id</code> esiste già, il tema viene aggiornato e <b>le partite che lo usano cambiano subito stile</b>.</p>
+      <div class="row wrap">
+        <select id="theme-pick"></select>
+        <button type="button" id="theme-load">Apri nell'editor</button>
+        <label class="filebtn">📂 Carica file<input type="file" id="theme-file" accept=".json,application/json" hidden></label>
+        <button type="button" id="theme-prompt">🤖 Copia prompt per LLM</button>
+        <a href="/api/schema" target="_blank" class="btnlink">Schema JSON</a>
+      </div>
+      <textarea id="theme-json" spellcheck="false" placeholder='{ "id": "casa-mia", "name": "Tombola di Casa Mia", ... }'></textarea>
+      <div id="theme-msg" class="msg"></div>
+      <div class="row end">
+        <button value="close" class="ghost">Chiudi</button>
+        <button type="button" id="theme-save" class="primary">Valida e salva</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toasts"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

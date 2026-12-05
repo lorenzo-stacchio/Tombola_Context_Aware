@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tema Tombola Context-Aware",
+  "type": "object",
+  "required": ["id", "name"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$", "description": "Identificativo univoco. Stesso id = aggiorna il tema esistente." },
+    "name": { "type": "string", "maxLength": 80, "description": "Titolo mostrato in alto." },
+    "house": { "type": "string", "maxLength": 80, "description": "Nome della casa/famiglia." },
+    "subtitle": { "type": "string", "maxLength": 160 },
+    "locale": { "type": "string", "default": "it-IT", "description": "Lingua della voce che legge i numeri." },
+    "numbers": {
+      "type": "object",
+      "properties": {
+        "min": { "type": "integer", "default": 1 },
+        "max": { "type": "integer", "default": 90 }
+      },
+      "description": "Intervallo dei numeri estraibili (da 10 a 500 valori)."
+    },
+    "card": {
+      "type": "object",
+      "properties": {
+        "rows": { "type": "integer", "minimum": 1, "maximum": 6, "default": 3 },
+        "cols": { "type": "integer", "minimum": 1, "maximum": 12, "default": 9 },
+        "perRow": { "type": "integer", "minimum": 1, "default": 5, "description": "Numeri per riga, <= cols." }
+      },
+      "description": "Forma della cartella. L'intervallo numeri è diviso in 'cols' colonne (come le decine)."
+    },
+    "labels": {
+      "type": "object",
+      "description": "Significato di ciascun numero (la 'smorfia' della casa). Chiave = numero come stringa.",
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string", "maxLength": 120 },
+          { "type": "object", "properties": { "text": { "type": "string", "maxLength": 120 }, "emoji": { "type": "string", "maxLength": 16 } } }
+        ]
+      }
+    },
+    "prizes": {
+      "type": "array",
+      "description": "Premi in ordine. count = numeri sulla stessa riga, oppure \"full\" per la cartella completa.",
+      "items": {
+        "type": "object",
+        "required": ["id", "count"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string", "maxLength": 40 },
+          "count": { "oneOf": [ { "type": "integer", "minimum": 1 }, { "const": "full" } ] }
+        }
+      }
+    },
+    "style": {
+      "type": "object",
+      "properties": {
+        "colors": {
+          "type": "object",
+          "description": "Colori CSS (hex, rgb(), rgba(), nomi).",
+          "properties": {
+            "background": {"type": "string"}, "surface": {"type": "string"}, "surfaceStrong": {"type": "string"},
+            "primary": {"type": "string"}, "accent": {"type": "string"}, "text": {"type": "string"}, "muted": {"type": "string"},
+            "card": {"type": "string"}, "cardText": {"type": "string"}, "drawn": {"type": "string"}, "drawnText": {"type": "string"},
+            "marked": {"type": "string"}, "ball": {"type": "string"}, "ballText": {"type": "string"}
+          }
+        },
+        "background": { "type": "string", "description": "Valore CSS 'background' (colore o gradiente)." },
+        "backgroundImage": { "type": "string", "description": "URL di un'immagine di sfondo (opzionale)." },
+        "fonts": { "type": "object", "properties": { "heading": {"type": "string"}, "body": {"type": "string"} } },
+        "fontUrl": { "type": "string", "description": "URL https di un CSS font (es. Google Fonts). Serve internet." },
+        "radius": { "type": "string", "description": "Arrotondamento angoli, es. '14px'." },
+        "ornaments": { "type": "array", "items": { "type": "string" }, "maxItems": 8, "description": "Emoji decorative nel titolo." },
+        "ballShape": { "enum": ["circle", "rounded", "square"] }
+      }
+    },
+    "messages": {
+      "type": "object",
+      "properties": {
+        "draw": { "type": "string", "description": "Letto a voce a ogni estrazione. Segnaposto: {n} {label} {emoji}" },
+        "win": { "type": "string", "description": "Notifica di vincita. Segnaposto: {player} {prize}" },
+        "welcome": { "type": "string" }
+      }
+    },
+    "speech": { "type": "boolean", "default": true }
+  }
+}

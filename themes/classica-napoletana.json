@@ -1,0 +1,312 @@
+{
+  "id": "classica-napoletana",
+  "name": "Tombola Napoletana",
+  "house": "Casa di tutti",
+  "subtitle": "La smorfia della tradizione",
+  "locale": "it-IT",
+  "numbers": {
+    "min": 1,
+    "max": 90
+  },
+  "card": {
+    "rows": 3,
+    "cols": 9,
+    "perRow": 5
+  },
+  "labels": {
+    "1": {
+      "text": "L'Italia",
+      "emoji": "🇮🇹"
+    },
+    "2": {
+      "text": "'A piccerella",
+      "emoji": "👧"
+    },
+    "3": {
+      "text": "'A jatta",
+      "emoji": "🐈"
+    },
+    "4": {
+      "text": "'O puorco",
+      "emoji": "🐖"
+    },
+    "5": {
+      "text": "'A mano",
+      "emoji": "✋"
+    },
+    "6": {
+      "text": "Chella che guarda 'nterra",
+      "emoji": "🌸"
+    },
+    "7": {
+      "text": "'O vasetto",
+      "emoji": "🏺"
+    },
+    "8": {
+      "text": "'A Maronna",
+      "emoji": "🙏"
+    },
+    "9": {
+      "text": "'A figliata",
+      "emoji": "👶"
+    },
+    "10": {
+      "text": "'E fasule",
+      "emoji": "🫘"
+    },
+    "11": {
+      "text": "'E suricille",
+      "emoji": "🐭"
+    },
+    "12": {
+      "text": "'E surdate",
+      "emoji": "💂"
+    },
+    "13": {
+      "text": "Sant'Antonio",
+      "emoji": "😇"
+    },
+    "14": {
+      "text": "'O mbriaco",
+      "emoji": "🍷"
+    },
+    "15": {
+      "text": "'O guaglione",
+      "emoji": "🧒"
+    },
+    "16": {
+      "text": "'O culo",
+      "emoji": "🍑"
+    },
+    "17": {
+      "text": "'A disgrazia",
+      "emoji": "⚡"
+    },
+    "18": {
+      "text": "'O sango",
+      "emoji": "🩸"
+    },
+    "19": {
+      "text": "'A resata",
+      "emoji": "😂"
+    },
+    "20": {
+      "text": "'A festa",
+      "emoji": "🎉"
+    },
+    "21": {
+      "text": "'A femmena annura",
+      "emoji": "💃"
+    },
+    "22": {
+      "text": "'O pazzo",
+      "emoji": "🤪"
+    },
+    "23": {
+      "text": "'O scemo",
+      "emoji": "🙃"
+    },
+    "24": {
+      "text": "'E gguardie",
+      "emoji": "👮"
+    },
+    "25": {
+      "text": "Natale",
+      "emoji": "🎄"
+    },
+    "26": {
+      "text": "Nanninella",
+      "emoji": "👱‍♀️"
+    },
+    "27": {
+      "text": "'O cantero",
+      "emoji": "🚽"
+    },
+    "28": {
+      "text": "'E zzizze",
+      "emoji": "🍈"
+    },
+    "29": {
+      "text": "'O pate d''e criature",
+      "emoji": "👨"
+    },
+    "30": {
+      "text": "'E palle d''o tenente",
+      "emoji": "🎱"
+    },
+    "33": {
+      "text": "L'anne 'e Cristo",
+      "emoji": "✝️"
+    },
+    "34": {
+      "text": "'A capa",
+      "emoji": "🗣️"
+    },
+    "36": {
+      "text": "'E castagnelle",
+      "emoji": "🪘"
+    },
+    "39": {
+      "text": "'A funa 'nganna",
+      "emoji": "🪢"
+    },
+    "42": {
+      "text": "'O ccafè",
+      "emoji": "☕"
+    },
+    "44": {
+      "text": "'E ccancelle",
+      "emoji": "🔒"
+    },
+    "47": {
+      "text": "'O muorto",
+      "emoji": "💀"
+    },
+    "48": {
+      "text": "'O muorto che parla",
+      "emoji": "👻"
+    },
+    "52": {
+      "text": "'A mamma",
+      "emoji": "👩"
+    },
+    "53": {
+      "text": "'O viecchio",
+      "emoji": "👴"
+    },
+    "55": {
+      "text": "'A museca",
+      "emoji": "🎵"
+    },
+    "57": {
+      "text": "'O scartellato",
+      "emoji": "🍀"
+    },
+    "59": {
+      "text": "'E pile",
+      "emoji": "🧔"
+    },
+    "60": {
+      "text": "Se lamenta",
+      "emoji": "😩"
+    },
+    "61": {
+      "text": "'O cacciatore",
+      "emoji": "🏹"
+    },
+    "63": {
+      "text": "'A sposa",
+      "emoji": "👰"
+    },
+    "66": {
+      "text": "'E ddoie zetelle",
+      "emoji": "👯"
+    },
+    "69": {
+      "text": "Sottosopra",
+      "emoji": "🔃"
+    },
+    "71": {
+      "text": "L'ommo 'e merda",
+      "emoji": "💩"
+    },
+    "75": {
+      "text": "Pullecenella",
+      "emoji": "🎭"
+    },
+    "77": {
+      "text": "'E diavule",
+      "emoji": "😈"
+    },
+    "79": {
+      "text": "'O mariuolo",
+      "emoji": "🦹"
+    },
+    "80": {
+      "text": "'A vocca",
+      "emoji": "👄"
+    },
+    "82": {
+      "text": "'A tavula 'mbandita",
+      "emoji": "🍝"
+    },
+    "85": {
+      "text": "L'aneme 'o priatorio",
+      "emoji": "🔥"
+    },
+    "87": {
+      "text": "'E perucchie",
+      "emoji": "🐜"
+    },
+    "88": {
+      "text": "'E casecavalle",
+      "emoji": "🧀"
+    },
+    "90": {
+      "text": "'A paura",
+      "emoji": "😱"
+    }
+  },
+  "prizes": [
+    {
+      "id": "ambo",
+      "name": "Ambo",
+      "count": 2
+    },
+    {
+      "id": "terno",
+      "name": "Terno",
+      "count": 3
+    },
+    {
+      "id": "quaterna",
+      "name": "Quaterna",
+      "count": 4
+    },
+    {
+      "id": "cinquina",
+      "name": "Cinquina",
+      "count": 5
+    },
+    {
+      "id": "tombola",
+      "name": "Tombola!",
+      "count": "full"
+    }
+  ],
+  "style": {
+    "colors": {
+      "background": "#7a1020",
+      "surface": "rgba(255,240,210,0.10)",
+      "primary": "#c8102e",
+      "accent": "#f4c430",
+      "text": "#fff6e5",
+      "muted": "#f0d9b5",
+      "card": "#fff8e7",
+      "cardText": "#3a1d0e",
+      "drawn": "#c8102e",
+      "drawnText": "#ffffff",
+      "marked": "#f9e4a0",
+      "ball": "#fffdf5",
+      "ballText": "#7a1020"
+    },
+    "background": "radial-gradient(circle at 50% -10%, #b31b2f, #5a0a17 70%)",
+    "fonts": {
+      "heading": "Georgia, 'Times New Roman', serif",
+      "body": "system-ui, sans-serif"
+    },
+    "radius": "12px",
+    "ornaments": [
+      "🎄",
+      "🎲",
+      "⭐"
+    ],
+    "ballShape": "circle"
+  },
+  "messages": {
+    "draw": "{n}! {label}",
+    "win": "{player} fa {prize}!",
+    "welcome": "Buone feste! Che la smorfia sia con voi."
+  },
+  "speech": true
+}

@@ -1,0 +1,136 @@
+{
+  "id": "casa-nonna",
+  "name": "La Tombola della Nonna",
+  "house": "Casa della Nonna Pina",
+  "subtitle": "Cappelletti, camino e centrini",
+  "locale": "it-IT",
+  "numbers": {
+    "min": 1,
+    "max": 90
+  },
+  "card": {
+    "rows": 3,
+    "cols": 9,
+    "perRow": 5
+  },
+  "labels": {
+    "1": {
+      "text": "La nonna",
+      "emoji": "👵"
+    },
+    "7": {
+      "text": "Il gatto Fufi sul divano",
+      "emoji": "🐈"
+    },
+    "12": {
+      "text": "I cappelletti",
+      "emoji": "🥟"
+    },
+    "18": {
+      "text": "Il ragù della domenica",
+      "emoji": "🍝"
+    },
+    "22": {
+      "text": "Il nonno che dorme",
+      "emoji": "😴"
+    },
+    "25": {
+      "text": "Natale",
+      "emoji": "🎄"
+    },
+    "33": {
+      "text": "Il centrino all'uncinetto",
+      "emoji": "🧶"
+    },
+    "42": {
+      "text": "Il caffè con la moka",
+      "emoji": "☕"
+    },
+    "47": {
+      "text": "Il telegiornale a tutto volume",
+      "emoji": "📺"
+    },
+    "55": {
+      "text": "La radio in cucina",
+      "emoji": "📻"
+    },
+    "63": {
+      "text": "La foto del matrimonio",
+      "emoji": "💒"
+    },
+    "77": {
+      "text": "Il panettone",
+      "emoji": "🍞"
+    },
+    "88": {
+      "text": "Le caramelle nella borsetta",
+      "emoji": "🍬"
+    },
+    "90": {
+      "text": "Mangia che sei sciupato!",
+      "emoji": "🍽️"
+    }
+  },
+  "prizes": [
+    {
+      "id": "ambo",
+      "name": "Ambo (un centrino)",
+      "count": 2
+    },
+    {
+      "id": "terno",
+      "name": "Terno (un torrone)",
+      "count": 3
+    },
+    {
+      "id": "quaterna",
+      "name": "Quaterna",
+      "count": 4
+    },
+    {
+      "id": "cinquina",
+      "name": "Cinquina",
+      "count": 5
+    },
+    {
+      "id": "tombola",
+      "name": "Tombola della Nonna",
+      "count": "full"
+    }
+  ],
+  "style": {
+    "colors": {
+      "surface": "rgba(120,80,40,0.10)",
+      "surfaceStrong": "rgba(120,80,40,0.20)",
+      "primary": "#a0522d",
+      "accent": "#6b8e23",
+      "text": "#3e2a1a",
+      "muted": "#7a5c43",
+      "card": "#fffdf7",
+      "cardText": "#3e2a1a",
+      "drawn": "#a0522d",
+      "drawnText": "#fffdf7",
+      "marked": "#e8d5a9",
+      "ball": "#fff8ec",
+      "ballText": "#a0522d"
+    },
+    "background": "repeating-linear-gradient(45deg, #f6ead2 0 22px, #f1e2c4 22px 44px)",
+    "fonts": {
+      "heading": "'Brush Script MT', 'Segoe Script', cursive",
+      "body": "Georgia, serif"
+    },
+    "radius": "20px",
+    "ornaments": [
+      "👵",
+      "🧶",
+      "🍝"
+    ],
+    "ballShape": "rounded"
+  },
+  "messages": {
+    "draw": "Numero {n}. {label}",
+    "win": "Brava/o {player}, hai fatto {prize}! Ora aiuta a sparecchiare.",
+    "welcome": "Lavatevi le mani che si gioca!"
+  },
+  "speech": true
+}

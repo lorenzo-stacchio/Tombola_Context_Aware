@@ -1,0 +1,115 @@
+{
+  "id": "casa-spaziale",
+  "name": "Tombola Galattica",
+  "house": "Appartamento di Luca & Sara",
+  "subtitle": "50 pianeti, 1 sola tombola",
+  "locale": "it-IT",
+  "numbers": {
+    "min": 1,
+    "max": 50
+  },
+  "card": {
+    "rows": 3,
+    "cols": 5,
+    "perRow": 3
+  },
+  "labels": {
+    "1": {
+      "text": "Il Sole",
+      "emoji": "☀️"
+    },
+    "3": {
+      "text": "La Terra",
+      "emoji": "🌍"
+    },
+    "4": {
+      "text": "Marte",
+      "emoji": "🔴"
+    },
+    "5": {
+      "text": "Giove",
+      "emoji": "🪐"
+    },
+    "10": {
+      "text": "La Luna",
+      "emoji": "🌙"
+    },
+    "13": {
+      "text": "Buco nero",
+      "emoji": "🕳️"
+    },
+    "21": {
+      "text": "Astronauta",
+      "emoji": "🧑‍🚀"
+    },
+    "27": {
+      "text": "Razzo",
+      "emoji": "🚀"
+    },
+    "33": {
+      "text": "Cometa",
+      "emoji": "☄️"
+    },
+    "42": {
+      "text": "La risposta a tutto",
+      "emoji": "🌌"
+    },
+    "50": {
+      "text": "Gli alieni",
+      "emoji": "👽"
+    }
+  },
+  "prizes": [
+    {
+      "id": "ambo",
+      "name": "Orbita",
+      "count": 2
+    },
+    {
+      "id": "terno",
+      "name": "Atterraggio",
+      "count": 3
+    },
+    {
+      "id": "tombola",
+      "name": "Supernova!",
+      "count": "full"
+    }
+  ],
+  "style": {
+    "colors": {
+      "surface": "rgba(120,160,255,0.08)",
+      "surfaceStrong": "rgba(120,160,255,0.18)",
+      "primary": "#7c4dff",
+      "accent": "#00e5ff",
+      "text": "#e8ecff",
+      "muted": "#9aa5d6",
+      "card": "#0f1433",
+      "cardText": "#e8ecff",
+      "drawn": "#7c4dff",
+      "drawnText": "#ffffff",
+      "marked": "#1f6f8b",
+      "ball": "#1b1f4d",
+      "ballText": "#00e5ff"
+    },
+    "background": "radial-gradient(ellipse at 70% 20%, #2a1a6e 0%, #070b1f 60%)",
+    "fonts": {
+      "heading": "'Orbitron', 'Trebuchet MS', sans-serif",
+      "body": "'Trebuchet MS', sans-serif"
+    },
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap",
+    "radius": "6px",
+    "ornaments": [
+      "🚀",
+      "🪐",
+      "✨"
+    ],
+    "ballShape": "square"
+  },
+  "messages": {
+    "draw": "Coordinata {n}. {label}",
+    "win": "Houston, {player} ha fatto {prize}!",
+    "welcome": "Allacciate le cinture."
+  },
+  "speech": true
+}
