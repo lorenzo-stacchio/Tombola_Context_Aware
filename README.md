@@ -20,6 +20,19 @@ python3 server.py --port 9000 --db /percorso/tombola.db
 
 Il server stampa l'indirizzo da aprire sugli altri dispositivi (es. `http://192.168.1.20:8000`).
 
+## Hosting temporaneo su GitHub Codespaces
+
+[![Apri in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/lorenzo-stacchio/tombola_context_aware)
+
+1. Clicca il badge (o *Code → Codespaces → Create codespace*).
+2. All'avvio il server parte da solo sulla porta 8000 e la porta viene resa **pubblica**:
+   l'indirizzo `https://<nome-codespace>-8000.app.github.dev` si può condividere con gli ospiti.
+   Se non è pubblica: pannello **PORTS** → tasto destro sulla 8000 → *Port Visibility* → *Public*.
+3. Riavvio manuale, se serve: `bash .devcontainer/start.sh` (log in `/tmp/tombola.log`).
+
+Il Codespace si ferma dopo un periodo di inattività (di default 30 min): è un hosting "momentaneo".
+Il database vive dentro il Codespace e resta finché il Codespace non viene eliminato.
+
 ## Come si gioca
 
 1. Chi ospita apre la pagina, sceglie il tema della casa e **crea la partita** → diventa il *banditore*
